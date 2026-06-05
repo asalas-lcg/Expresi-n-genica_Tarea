@@ -1,0 +1,1 @@
+  - pensar la lógica, estructuras de datos y funciones

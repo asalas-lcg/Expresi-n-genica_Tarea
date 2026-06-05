@@ -1,0 +1,1 @@
+  - definir escenarios para verificar si el programa funciona correctamente
