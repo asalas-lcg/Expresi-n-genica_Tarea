@@ -26,7 +26,7 @@ Donde status puede ser:
 5) Ignorar encabezado, líneas vacías o líneas incompletas (NA)
 6) Extraer gene, log2FoldChange y padj 
 7) Convertir log2FoldChange y padj a números # python lee todo como texto
-8) Guardar cada gen válido en una lista.
+8) Guardar cada gen válido en una lista
 9) Crear una lista vacía para genes significativos.
 10) Recorrer los genes válidos # creo que sería más rapido incluirlo en el ciclo for para cada gen e ignorarlo si el gen no cumple los principios, pero no se si vendrá en otras versiones
 11) Evaluar si cada gen cumple padj < 0.05 y abs(log2FoldChange) >= 1.
